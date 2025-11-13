@@ -1,0 +1,28 @@
+body{
+    text-align: center;
+    background-image: url(./canva-blue-watercolor-painting-phone-wallpaper-nJBy9EHtY1Q.jpg);
+}
+header {
+    padding: 80px 20px 40px;
+}
+h1{
+    font-family: "Dancing Script", cursive;
+    font-size: 48px;
+    color: #008080;
+    margin-bottom: 20px;
+}
+p.subtitle{
+    font-size: 20px;
+    color: #008080;
+}
+footer{
+    margin-top: 40px;
+    padding: 10px;
+    font-size: 14px;
+    color: #008080;
+}
+.profile-pic{
+    border-radius: 60%;
+    border: 3px solid #008080;
+
+}
